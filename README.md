@@ -1,5 +1,7 @@
 # SNOTEL Snow Drought Dashboard
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=snotel-swe-percentile)
+
 Real-time tracking and visualization of snow drought conditions across the western United States and Alaska using NRCS SNOTEL data.
 
 🌐 **Live Dashboard**: [https://ajoros.github.io/snowdrought](https://ajoros.github.io/snowdrought)
